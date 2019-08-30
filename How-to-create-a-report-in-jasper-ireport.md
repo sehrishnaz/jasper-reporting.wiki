@@ -1,0 +1,1 @@
+In this article I will show you how to **[create jasper report from scratch](http://learnopenerp.blogspot.com/2017/11/how-to-create-report-in-jasper-ireport.html)**.
