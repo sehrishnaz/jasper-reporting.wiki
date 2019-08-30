@@ -1,0 +1,1 @@
+In this article you will learn how to add custom font in ireport as jasper reports font extension. Here custom font means the font style or font family that is not exists in ireport tools or properties. Read more about **[How to add custom font in ireport](http://learnopenerp.blogspot.com/2017/11/how-to-add-custom-font-in-ireport.html)**
