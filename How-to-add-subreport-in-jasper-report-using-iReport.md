@@ -1,0 +1,1 @@
+In this tutorial I will show you how to add sub reports in jasper report using iReport. Before adding subreport in our main report we need to discuss about subreport that what they are. Read more about **[How to add subreport in jasper report using iReport](http://learnopenerp.blogspot.com/2017/11/how-to-add-subreport-in-jasper-report.html)**
