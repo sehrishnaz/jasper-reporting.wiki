@@ -1,0 +1,1 @@
+In this article you will learn how to add Column Wise Grand Total in Jasper Reports using iReport, [read more in detail](https://learnopenerp.blogspot.com/2020/08/column-grand-total-in-crosstab-using-ireport.html)
