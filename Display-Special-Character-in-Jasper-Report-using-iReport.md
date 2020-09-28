@@ -1,0 +1,1 @@
+In this article you will learn how to display Special Character in Jasper Report using iReport, [read more in detail](https://learnopenerp.blogspot.com/2020/07/display-special-character-in-jasper-report-using-ireport.html) 
